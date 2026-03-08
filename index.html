@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Login</title>
+        <style>
+            *{
+                overflow: hidden;
+            }
+            body{
+                background:
+		  radial-gradient(35.36% 35.36% at 100% 25%,#0000 66%,#ffc9d7d1 68% 70%,#0000 72%) 100px 100px/calc(2*100px) calc(2*100px),
+		  radial-gradient(35.36% 35.36% at 0    75%,#0000 66%,#ffc9d7d1 68% 70%,#0000 72%) 100px 100px/calc(2*100px) calc(2*100px),
+		  radial-gradient(35.36% 35.36% at 100% 25%,#0000 66%,#ffc9d7d1 68% 70%,#0000 72%) 0 0/calc(2*100px) calc(2*100px),
+		  radial-gradient(35.36% 35.36% at 0    75%,#0000 66%,#ffc9d7d1 68% 70%,#0000 72%) 0 0/calc(2*100px) calc(2*100px),
+		  repeating-conic-gradient(#F5F5FF 0 25%,#0000 0 50%) 0 0/calc(2*100px) calc(2*100px),
+		  radial-gradient(#0000 66%,#ffc9d7d1 68% 70%,#0000 72%) 0 calc(100px/2)/100px 100px
+		  #F5F5FF;
+           
+	background-size: 200px 200px;
+                height: 100vh;
+                width: 100vw;
+                
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                
+
+            }
+            .container{
+                background-color: #ffa9c0;
+                width: 70vmin;
+                height: 45vmin;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                border-radius: 30px;
+                box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+                
+            }
+            .card{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                width: 43vmin;
+                height: 43vmin;
+                margin-top: -5vmin;
+                color: #ffeeee;
+            }
+            .card h1{
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: 9vmin;
+                margin-bottom: -3vmin;
+            }
+            h3{
+                font-family: 'Courier New', Courier, monospace;
+                font-size: 2.7vmin;
+                margin-bottom: 0vmin;
+                margin-bottom: 1vmin;
+            }
+            input{
+                background-color: #ff5580;
+                color: #ffffff;
+                border: 2px solid #ff5580;
+                border-radius: 50vmin;
+                margin: 1vmin;
+                padding: 1.3vmin;
+                width: 30vmin;
+                box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.3);
+                font-size: 2.5vmin;
+                font-family: 'Poppins', sans-serif;
+        
+            }
+            input:hover[placeholder="Your beautiful name"]{
+                color: #ffffff;
+                border: 2px solid rgb(255, 255, 255);;
+
+            }
+            input:hover[type="submit"]{
+                color: #ffffff;
+                border: 2px solid rgb(255, 255, 255);;
+
+            }
+            input::placeholder{
+                color: #ffeeee;
+                opacity: 1;
+            }
+          
+        </style>
+    </head>
+    <body>
+        <div class="container">
+           <div class="card">
+            <h1>Is it You ?</h1>
+            <h3>It is to check whether you are the person whom the page is created for...  </h3>
+            <input type="text" id="name" placeholder="Your beautiful name" required>
+            <a href="letter.html">
+                <input type="submit" onclick="validateForm(event)" value="Yes, Its me😊❤️">
+            </a>
+           </div>
+        </div>
+        <script>
+            function validateForm(event) {
+            let name = document.getElementById("name").value;
+            if (name.trim() === "") {
+                alert("Please fill your name !!!");
+                event.preventDefault();
+                return;
+            }
+            if (name.toLowerCase() !== "her") {
+                alert("no you are not alloweded to enter...");
+                event.preventDefault();
+                return;
+            }
+        }
+        </script>
+    </body>
+</html>
